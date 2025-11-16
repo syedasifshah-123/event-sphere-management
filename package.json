@@ -1,0 +1,33 @@
+{
+     "name": "server",
+     "version": "1.0.0",
+     "main": "app.js",
+     "type": "module",
+     "scripts": {
+          "start": "node app.js",
+          "dev": "nodemon app.js"
+     },
+     "keywords": [],
+     "author": "Syed Asif Shah",
+     "license": "ISC",
+     "description": "This is event shpere management project.",
+     "devDependencies": {
+          "nodemon": "^3.1.11"
+     },
+     "dependencies": {
+          "bcrypt": "^6.0.0",
+          "cloudinary": "^2.8.0",
+          "connect-mongo": "^5.1.0",
+          "cookie-parser": "^1.4.7",
+          "cors": "^2.8.5",
+          "dotenv": "^17.2.3",
+          "express": "^5.1.0",
+          "express-session": "^1.18.2",
+          "jsonwebtoken": "^9.0.2",
+          "mongoose": "^8.19.4",
+          "multer": "^2.0.2",
+          "multer-storage-cloudinary": "^4.0.0",
+          "nodemailer": "^7.0.10",
+          "zod": "^4.1.12"
+     }
+}
